@@ -8,7 +8,9 @@
 -- =====================================================================
 
 -- @refuse prix négatif
--- INSERT INTO ... ;
+INSERT INTO seance (id_salle, id_film, debut, prix, places_vendues)
+VALUES (1, 1, '2024-01-01 20:00:00', -10.0, 50); 
 
 -- @accepte séance à prix inconnu
--- INSERT INTO ... ;
+INSERT INTO seance (id_salle, id_film, debut, prix, places_vendues)
+VALUES (1, 1, '2024-01-01 20:00:00', NULL, 50);
